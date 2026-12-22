@@ -1,0 +1,898 @@
+[
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\0.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\0_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:21.560462",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\1.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\1_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:22.026998",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\10.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\2_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:22.583485",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\100.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\3_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:22.696313",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\101.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\4_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:22.817683",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\102.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\5_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:22.926283",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\103.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\6_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:23.060864",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\104.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\7_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:23.173029",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\105.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\8_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:23.309248",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\106.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\9_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:23.465098",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\107.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\10.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:23.601386",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\108.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\11_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:23.716836",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\109.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\12_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:23.864819",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\11.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\13_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:24.385557",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\110.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\14_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:24.558810",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\111.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\15_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:24.715058",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\112.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\16_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:24.929920",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\113.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\17_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:25.155758",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\114.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\18_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:25.321294",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\115.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\19_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:25.464918",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\116.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\20_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:25.601815",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\117.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\21_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:25.840544",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\118.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\22_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:25.970383",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\119.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\23_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:26.110175",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\12.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\24_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:26.626235",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\120.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\25_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:26.721509",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\121.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\26_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:26.849852",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\122.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\27_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:26.998027",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\123.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\28_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:27.135525",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\124.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\29_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:27.249550",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\125.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\30_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:27.475231",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\126.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\31_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:27.749699",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\127.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\32_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:27.984554",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\13.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\33_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:28.467720",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\14.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\34_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:29.512874",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\15.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\35_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:30.084503",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\16.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\36_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:30.759266",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\17.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\37_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:31.202580",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\18.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\38_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:31.785471",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\19.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\39_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:32.483646",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\2.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\40_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:32.897234",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\20.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\41_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:33.319128",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\21.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\42_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:33.774391",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\22.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\43_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:34.253803",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\23.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\44_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:34.703989",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\24.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\45_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:35.096029",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\25.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\46_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:35.524553",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\26.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\47_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:35.988876",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\27.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\48_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:36.389991",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\28.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\49_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:36.731907",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\29.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\50_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:37.210422",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\3.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\51_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:37.677383",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\30.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\52_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:38.142882",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\31.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\53_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:38.593954",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\32.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\54_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:38.938695",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\33.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\55_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:39.302235",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\34.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\56_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:39.794258",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\35.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\57_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:40.164794",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\36.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\58_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:40.719804",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\37.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\59_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:41.306542",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\38.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\60_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:42.018519",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\39.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\61_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:42.661988",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\4.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\62_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:43.166568",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\40.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\63_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:43.592905",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\41.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\64_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:44.027321",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\42.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\65_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:44.560840",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\43.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\66_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:45.042371",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\44.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\67_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:45.473802",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\45.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\68_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:45.989990",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\46.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\69_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:46.394968",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\47.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\70_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:46.756425",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\48.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\71_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:47.195317",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\49.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\72_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:47.659132",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\5.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\73_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:48.107091",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\50.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\74_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:48.555085",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\51.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\75_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:49.019793",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\52.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\76_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:49.482244",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\53.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\77_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:49.947257",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\54.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\78_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:50.416524",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\55.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\79_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:50.877087",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\56.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\80_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:51.418340",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\57.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\81_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:51.834753",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\58.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\82_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:52.196874",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\59.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\83_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:52.565136",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\6.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\84_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:53.044805",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\60.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\85_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:53.429321",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\61.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\86_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:53.894248",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\62.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\87_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:54.363065",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\63.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\88_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:54.872580",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\64.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\89_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:55.331854",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\65.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\90_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:55.734298",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\66.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\91_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:56.158210",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\67.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\92_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:56.618979",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\68.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\93_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:57.015076",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\69.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\94_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:57.711321",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\7.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\95_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:58.193048",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\70.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\96_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:59.152127",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\71.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\97_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:59.440746",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\72.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\98_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:44:59.763328",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\73.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\99_1.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:00.841321",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\74.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\100.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:02.584888",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\75.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\101.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:04.327609",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\76.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\102.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:06.018189",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\77.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\103.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:07.747974",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\78.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\104.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:08.183766",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\79.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\105.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:09.910605",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\8.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\106.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:10.393222",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\80.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\107.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:10.728678",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\81.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\108.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:10.858700",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\82.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\109.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:11.009474",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\83.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\110.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:11.184630",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\84.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\111.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:11.307416",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\85.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\112.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:11.460847",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\86.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\113.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:11.738447",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\87.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\114.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:11.858432",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\88.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\115.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:11.994916",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\89.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\116.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:12.170958",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\9.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\117.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:12.759993",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\90.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\118.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:12.914367",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\91.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\119.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:13.033746",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\92.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\120.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:13.173033",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\93.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\121.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:13.371393",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\94.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\122.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:13.477689",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\95.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\123.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:13.678869",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\96.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\124.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:13.841245",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\97.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\125.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:13.995890",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\98.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\126.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:14.108109",
+        "undone": false
+    },
+    {
+        "old_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\.fm_recovery\\99.png",
+        "new_path": "C:\\Users\\HP\\Desktop\\husain\\husain\\areeba\\127.png",
+        "operation": "convert",
+        "time": "2026-12-22T21:45:14.306251",
+        "undone": false
+    }
+]
